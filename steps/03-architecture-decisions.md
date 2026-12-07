@@ -1,13 +1,5 @@
 # 3. Architecture Decisions (what)
 
-[← Back to Macro Checklist](../README.md)
-
-**Goal:** Decide what the product foundations must support. Record each decision as an ADR.
-
-**Exit criteria:** Decisions recorded (ADRs).
-
-## Micro Steps
-
 - [ ] 0. Tenancy
 - [ ] 1. Code Structure
 - [ ] 2. Identity
@@ -18,4 +10,4 @@
 - [ ] 7. Observability
 - [ ] 8. Security Baseline
 
-## Notes
+**Done when:** Decisions recorded (ADRs).
